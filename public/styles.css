@@ -330,6 +330,11 @@ button, input, select, textarea { font-family: inherit; }
   to { stroke-dashoffset: 0; }
 }
 
+@media (max-width: 1360px) and (min-width: 981px) {
+  .author-guide-hero-card { width: 282px; padding: 16px; }
+  .rigor-card { width: 244px; padding: 14px 16px; }
+}
+
 @media (max-width: 980px) {
   .explore-layout { grid-template-columns: 1fr; }
   .explore-sidebar { position: static; }
@@ -1207,6 +1212,11 @@ button, input, select, textarea { font-family: inherit; }
   .nav-pill-track, .header-ctas { display: none; }
   .mobile-menu-btn { display: inline-flex; }
 }
+@media (max-width: 1360px) and (min-width: 981px) {
+  .author-guide-hero-card { width: 282px; padding: 16px; }
+  .rigor-card { width: 244px; padding: 14px 16px; }
+}
+
 @media (max-width: 980px) {
   .hero-grid, .home-split-grid, .quick-cards-grid, .kpi-grid, .admin-shell { grid-template-columns: 1fr; }
   .hero-showcase {
@@ -1980,6 +1990,11 @@ button, input, select, textarea { font-family: inherit; }
 }
 
 /* ---------- Responsive Rules for New Grids ---------- */
+@media (max-width: 1360px) and (min-width: 981px) {
+  .author-guide-hero-card { width: 282px; padding: 16px; }
+  .rigor-card { width: 244px; padding: 14px 16px; }
+}
+
 @media (max-width: 980px) {
   .stat-mini-grid { grid-template-columns: repeat(2, 1fr); }
   .info-box-grid, .info-box-grid.cols-3, .fee-grid, .sample-track-grid { grid-template-columns: 1fr; }
@@ -2663,5 +2678,851 @@ body.is-preloading .cascade-card {
   }
   82% {
     transform: rotateX(20deg) rotateY(-36deg) rotateZ(-3deg) translateY(-7px);
+  }
+}
+
+/* ==========================================================================
+   TIER-1 INTERNATIONAL ACADEMIC JOURNAL POLISH
+   Calm archival ivory canvas, crisp 1px hairline hierarchy, tabular numerals,
+   restrained editorial motion, indexing trust band, and 4-column footer.
+   ========================================================================== */
+:root {
+  --bg-ivory: #FAF8F5;
+  --bg-card: #FFFFFF;
+  --border-warm: #E5DED4;
+  --shadow-soft: 0 2px 12px rgba(32, 16, 18, 0.045);
+  --shadow-elevated: 0 12px 30px rgba(32, 16, 18, 0.09);
+}
+
+/* Tabular numerals for DOIs, reads, metrics, KPIs, and dates */
+.metric-value,
+.kpi-val,
+.stat-mini-val,
+.fee-price,
+.banner-stat-pill strong,
+.journal-metrics-row strong,
+.data-table td,
+.deadline-date {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Comfortable scholarly reading measure */
+.card-surface p,
+.hero-subtitle,
+.banner-desc {
+  max-width: 68ch;
+}
+
+/* Crisp hairline discipline on cards */
+.card-surface {
+  background: #FFFFFF;
+  border: 1px solid #E5DED4;
+  box-shadow: 0 2px 14px rgba(32, 16, 18, 0.04);
+  transition: border-color 0.24s ease, box-shadow 0.24s ease, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.interactive-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(182, 141, 64, 0.65);
+  box-shadow: 0 12px 28px rgba(32, 16, 18, 0.085);
+}
+
+/* Refined, restrained hero book orbit (stately 14s museum cadence) */
+.book-3d {
+  animation-duration: 14s !important;
+}
+
+/* Authoritative Hero Rigor Card (replaces vague gradient placeholder) */
+.rigor-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E5DED4 !important;
+  border-top: 3px solid #B68D40 !important;
+  box-shadow: 0 14px 32px rgba(32, 16, 18, 0.08) !important;
+  justify-content: space-between !important;
+}
+
+.rigor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 14px;
+  margin-top: 10px;
+}
+
+.rigor-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+  color: #4A151B;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.rigor-item span {
+  font-size: 10.5px;
+  color: #6B5E59;
+  font-weight: 500;
+}
+
+/* International Indexing & Ethics Trust Band */
+.indexing-band {
+  background: #FFFFFF;
+  border-top: 1px solid #E5DED4;
+  border-bottom: 1px solid #E5DED4;
+  padding: 16px 0;
+}
+
+.indexing-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.indexing-label {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7E706A;
+  white-space: nowrap;
+}
+
+.indexing-badges {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.indexing-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #FAF8F5;
+  border: 1px solid #E5DED4;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #3B2D2E;
+  white-space: nowrap;
+}
+
+.indexing-badge b {
+  color: #B68D40;
+  font-size: 10px;
+}
+
+/* Calm, refined primary CTA buttons (reduced heavy glow/offset) */
+.btn-primary-burgundy {
+  box-shadow: 0 2px 0 rgba(48, 10, 15, 0.8), 0 6px 16px rgba(74, 21, 27, 0.16) !important;
+}
+
+.btn-primary-burgundy:hover {
+  box-shadow: 0 3px 0 rgba(48, 10, 15, 0.85), 0 10px 22px rgba(74, 21, 27, 0.22) !important;
+}
+
+/* ---------- 4-Column International Academic Footer ---------- */
+.site-footer {
+  background: #28090D;
+  color: #E8DDD0;
+  margin-top: 64px;
+  border-top: 2px solid #B68D40;
+}
+
+.footer-grid {
+  padding: 48px 0 36px;
+  display: grid;
+  grid-template-columns: 1.55fr 1fr 1fr 1.1fr;
+  gap: 36px;
+}
+
+.footer-col-title {
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #E8C77B;
+  margin: 0 0 14px;
+}
+
+.footer-col-links {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 13px;
+  color: #D7C8B8;
+}
+
+.footer-col-links a {
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-col-links a:hover {
+  color: #FFFFFF;
+  transform: translateX(2px);
+}
+
+.footer-mission {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #CBBBA9;
+  margin: 14px 0 16px;
+  max-width: 340px;
+}
+
+.footer-meta-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.footer-meta-pill {
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(201, 162, 84, 0.3);
+  font-size: 11px;
+  font-weight: 600;
+  color: #E8C77B;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 18px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #B9A798;
+}
+
+@media (max-width: 1360px) and (min-width: 981px) {
+  .author-guide-hero-card { width: 282px; padding: 16px; }
+  .rigor-card { width: 244px; padding: 14px 16px; }
+}
+
+@media (max-width: 980px) {
+  .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; }
+}
+
+@media (max-width: 640px) {
+  .footer-grid { grid-template-columns: 1fr; padding: 34px 0 26px; gap: 24px; }
+  .indexing-inner { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
+
+/* ==========================================================================
+   UPGRADED PUBLICATION PROCESS TIMELINE CARD
+   ========================================================================== */
+.workflow-card {
+  display: flex;
+  flex-direction: column;
+  border-top: 3px solid #4A151B;
+}
+
+.workflow-sla-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #F6EFE2;
+  border: 1px solid rgba(182, 141, 64, 0.45);
+  color: #4A151B;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.workflow-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.workflow-timeline::before {
+  content: '';
+  position: absolute;
+  left: 27px;
+  top: 26px;
+  bottom: 26px;
+  width: 1.5px;
+  background: linear-gradient(180deg, #B68D40 0%, rgba(182, 141, 64, 0.4) 70%, rgba(74, 21, 27, 0.25) 100%);
+  pointer-events: none;
+}
+
+.workflow-step-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 12px 12px 10px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.22s ease, border-color 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.workflow-step-item:hover {
+  background: #FAF8F5;
+  border-color: #E5DED4;
+  transform: translateX(3px);
+}
+
+.workflow-node {
+  position: relative;
+  z-index: 1;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #5A1A22, #380D12);
+  border: 2px solid #E8C77B;
+  color: #F6E6C2;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(74, 21, 27, 0.16);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background 0.24s ease;
+}
+
+.workflow-step-item:hover .workflow-node {
+  transform: scale(1.08);
+  background: #4A151B;
+}
+
+.workflow-step-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.workflow-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.workflow-step-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #1F1415;
+  line-height: 1.25;
+}
+
+.workflow-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #FAF8F5;
+  border: 1px solid #E5DED4;
+  color: #7A5820;
+  white-space: nowrap;
+}
+
+.workflow-step-desc {
+  font-size: 12.5px;
+  color: #5C4E4A;
+  line-height: 1.45;
+  margin-top: 3px;
+}
+
+.workflow-arrow {
+  color: #B68D40;
+  font-size: 15px;
+  font-weight: 700;
+  opacity: 0.55;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  flex-shrink: 0;
+}
+
+.workflow-step-item:hover .workflow-arrow {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+.workflow-footer {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-warm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Scholarly Journal Cover & Directory SVG Emblems ---------- */
+.thumb-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(232, 199, 123, 0.92);
+  margin: auto 0;
+  padding: 2px 0;
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.thumb-symbol svg {
+  width: 24px;
+  height: 24px;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.paper-row:hover .thumb-symbol {
+  transform: scale(1.1);
+}
+
+.journal-emblem-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid rgba(201, 162, 84, 0.55);
+  color: #F2D794;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 14px rgba(32, 16, 18, 0.14);
+}
+
+.journal-emblem-badge svg {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 640px) {
+  .thumb-symbol svg { width: 18px; height: 18px; }
+}
+
+/* ==========================================================================
+   INTERNATIONAL SCHOLARLY GRID LAYOUT SYSTEM
+   Subtle archival print grid canvas, equal-height stretched card rows,
+   bottom-aligned actions, and disciplined vertical rhythm.
+   ========================================================================== */
+body {
+  background-color: #FAF8F5;
+  background-image:
+    linear-gradient(to right, rgba(74, 21, 27, 0.024) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(74, 21, 27, 0.024) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Equal-height stretched grids across every page */
+.home-split-grid,
+.quick-cards-grid,
+.kpi-grid,
+.stat-mini-grid,
+.info-box-grid,
+.fee-grid,
+.sample-track-grid {
+  align-items: stretch;
+}
+
+.home-split-grid > .card-surface,
+.quick-cards-grid > .card-surface,
+.quick-cards-grid > .quick-card,
+.kpi-grid > .kpi-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Uniform 3-col Quick Cards with hairline discipline */
+.quick-cards-grid {
+  gap: 20px;
+  margin: 28px 0 32px;
+}
+
+.quick-card {
+  border-radius: 16px;
+  padding: 24px 26px;
+  min-height: 158px;
+}
+
+/* Align Featured Paper Card rows & bottom-align actions cleanly */
+.paper-row {
+  display: grid;
+  grid-template-columns: 78px 1fr;
+  gap: 18px;
+  align-items: start;
+  padding: 18px 0;
+}
+
+.paper-row > div:last-child {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Push workflow footer cleanly to bottom when stretched alongside Current Issue */
+.workflow-card .workflow-footer {
+  margin-top: auto;
+}
+
+/* Clean aligned Journals & Archive cards */
+.journal-card > div:last-child {
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+/* Disciplined Editorial Board & Info cards */
+.info-box {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Uniform container section spacing */
+.page-section {
+  padding: 32px 0 44px;
+}
+
+@media (max-width: 640px) {
+  .paper-row {
+    grid-template-columns: 60px 1fr;
+    gap: 12px;
+  }
+  .page-section { padding: 20px 0 28px; }
+}
+
+/* ==========================================================================
+   BESPOKE CONTENT-SPECIFIC INFOGRAPHICS & DIAGRAMS
+   (Author Guide Blueprint, Peer Review Flow, DOI Anatomy, Speed Comparison,
+    APC Allocation Bar, Interactive Checklist, Document Shelf)
+   ========================================================================== */
+
+/* 1. Manuscript Page Blueprint (#guide) */
+.guide-blueprint-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  align-items: start;
+  margin: 18px 0 24px;
+}
+
+.ms-page-mockup {
+  position: relative;
+  background: #FFFEFA;
+  border: 1px solid #C9BFA8;
+  border-radius: 6px;
+  padding: 22px 20px;
+  box-shadow: 0 12px 28px rgba(32, 16, 18, 0.1);
+}
+
+.ms-margin-guide {
+  border: 1px dashed rgba(182, 141, 64, 0.65);
+  padding: 12px;
+  border-radius: 3px;
+  position: relative;
+}
+
+.ms-margin-label {
+  position: absolute;
+  top: -8px;
+  right: 8px;
+  background: #FFFEFA;
+  padding: 0 4px;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: #B68D40;
+  letter-spacing: 0.05em;
+}
+
+.ms-block {
+  border-radius: 3px;
+  margin-bottom: 8px;
+  padding: 5px 7px;
+  font-size: 9px;
+  font-weight: 700;
+  color: #4A151B;
+  background: #F6EFE2;
+  border-left: 3px solid #4A151B;
+}
+
+.ms-block.alt {
+  background: #EEF4F0;
+  border-left-color: #1D3C2B;
+  color: #1D3C2B;
+}
+
+.ms-line {
+  height: 3px;
+  background: #E2D8C8;
+  border-radius: 2px;
+  margin: 4px 0;
+}
+
+/* Interactive Checklist */
+.checklist-box {
+  background: #FAF8F5;
+  border: 1px solid #E5DED4;
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.checklist-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid #EDE5D8;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.checklist-row:last-child { border-bottom: none; }
+.checklist-row input { margin-top: 3px; accent-color: #4A151B; }
+.checklist-row.checked span { text-decoration: line-through; color: #8A7C76; }
+
+/* 2. Horizontal Peer Review Flow Infographic (#peer) */
+.flow-diagram {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0 24px;
+}
+
+.flow-node {
+  position: relative;
+  background: #FAF8F5;
+  border: 1px solid #E5DED4;
+  border-top: 3px solid #4A151B;
+  border-radius: 12px;
+  padding: 14px 12px;
+  text-align: center;
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.flow-node:hover {
+  transform: translateY(-3px);
+  border-color: #B68D40;
+}
+
+.flow-node.forest { border-top-color: #1D3C2B; }
+
+.flow-day {
+  display: inline-block;
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #EFE6D6;
+  color: #4A151B;
+  margin-bottom: 8px;
+}
+
+.flow-node h4 {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+  margin: 0 0 4px;
+  color: #1F1415;
+}
+
+.flow-node p {
+  font-size: 11px;
+  color: #5C4E4A;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Double-Blind Shield Visual */
+.blind-shield-grid {
+  display: grid;
+  grid-template-columns: 1fr 120px 1fr;
+  gap: 14px;
+  align-items: center;
+  background: #FAF8F5;
+  border: 1px solid #E5DED4;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 18px 0;
+}
+
+.shield-hub {
+  text-align: center;
+  padding: 12px 8px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #4A151B, #2E090E);
+  color: #F6E6C2;
+  border: 1px solid #C9A254;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* 3. Speed Comparison Horizontal Bars (#fast) */
+.speed-bar-box {
+  background: #FAF8F5;
+  border: 1px solid #E5DED4;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 18px 0;
+}
+
+.speed-row { margin-bottom: 14px; }
+.speed-row:last-child { margin-bottom: 0; }
+.speed-meta { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+.speed-track { height: 14px; background: #EAE1D3; border-radius: 999px; overflow: hidden; }
+.speed-fill { height: 100%; border-radius: 999px; transform-origin: left; animation: preloaderSweep 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+/* 4. DOI Anatomy Diagram (#doi) */
+.doi-anatomy {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: stretch;
+  background: #FAF8F5;
+  border: 1px solid #E5DED4;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 18px 0;
+}
+
+.doi-part {
+  flex: 1;
+  min-width: 140px;
+  padding: 14px 12px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  border: 1px solid #E5DED4;
+  border-top: 3px solid #4A151B;
+}
+
+.doi-part.gold { border-top-color: #B68D40; }
+.doi-part.forest { border-top-color: #1D3C2B; }
+.doi-code { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 14px; font-weight: 700; color: #1F1415; margin-bottom: 4px; word-break: break-all; }
+.doi-label { font-size: 11px; color: #6B5E59; font-weight: 600; }
+
+/* 5. Document Shelf (#downloads) */
+.doc-shelf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0 22px;
+}
+
+.doc-card {
+  background: #FAF8F5;
+  border: 1px solid #E5DED4;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.24s ease, border-color 0.24s ease, background 0.24s ease;
+}
+
+.doc-card:hover {
+  transform: translateY(-3px);
+  border-color: #B68D40;
+  background: #FFFFFF;
+}
+
+.doc-sheet {
+  width: 64px;
+  height: 78px;
+  border-radius: 4px 10px 4px 4px;
+  background: #FFFFFF;
+  border: 1px solid #D5C8B5;
+  box-shadow: 0 6px 14px rgba(32, 16, 18, 0.08);
+  padding: 10px 8px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.doc-badge {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: #FFFFFF;
+  background: #2B579A;
+  width: fit-content;
+}
+
+.doc-badge.pdf { background: #8A1E29; }
+.doc-badge.cert { background: #1D3C2B; }
+
+@media (max-width: 980px) {
+  .guide-blueprint-grid, .blind-shield-grid, .doc-shelf-grid { grid-template-columns: minmax(0, 1fr); }
+  .guide-blueprint-grid > *, .blind-shield-grid > *, .doc-shelf-grid > * { min-width: 0; max-width: 100%; }
+  .flow-diagram { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .flow-diagram { grid-template-columns: 1fr; }
+  .ms-page-mockup { padding: 14px 12px; width: 100%; max-width: 100%; box-sizing: border-box; }
+  .ms-margin-guide { padding: 10px 8px; }
+  .guide-blueprint-grid .data-table th,
+  .guide-blueprint-grid .data-table td { padding: 8px 8px; font-size: 11.5px; }
+}
+
+/* ==========================================================================
+   FINAL ACCESSIBILITY, SELECTION & PRINT POLISH
+   ========================================================================== */
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: rgba(74, 21, 27, 0.16);
+  color: #2E090E;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #B68D40;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .navbar-floating-wrap,
+  .site-footer,
+  .toast-root,
+  .btn-primary-burgundy,
+  .btn-secondary-ivory {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    background-image: none !important;
+  }
+  .card-surface {
+    box-shadow: none !important;
+    border-color: #CCCCCC !important;
   }
 }

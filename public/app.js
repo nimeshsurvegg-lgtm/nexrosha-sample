@@ -308,26 +308,62 @@ function renderPublicChrome(innerHtml) {
 
     <footer class="site-footer">
       <div class="container">
-        <div class="footer-top">
-          <div class="brand-group">
-            <div class="brand-crest">${ICONS.crest}</div>
-            <div>
+        <div class="footer-grid">
+          <div>
+            <div class="brand-group" style="padding-left:0;">
+              <div class="brand-crest">${ICONS.crest}</div>
               <div class="brand-acronym" style="font-size:20px;">NIJMR</div>
-              <div style="font-size:12px;color:#C9BCB0;">Nexoresha International Journal of Multidisciplinary Research</div>
+            </div>
+            <p class="footer-mission">
+              Nexoresha International Journal of Multidisciplinary Research — a peer-reviewed, open-access scholarly journal publishing original research monthly across science, technology, and humanities.
+            </p>
+            <div class="footer-meta-pills">
+              <span class="footer-meta-pill">ISSN: 2583-3480</span>
+              <span class="footer-meta-pill">CC BY 4.0</span>
+              <span class="footer-meta-pill">DOI Ready</span>
             </div>
           </div>
-          <div class="footer-links">
-            <a href="#journals">Journals</a>
-            <a href="#guide">Author guide</a>
-            <a href="#lookup">Track paper</a>
-            <a href="#fees">Publication fees</a>
-            <a href="#mine">My papers</a>
-            <a href="#help">Help &amp; FAQ</a>
+
+          <div>
+            <h4 class="footer-col-title">The Journal</h4>
+            <div class="footer-col-links">
+              <a href="#about">About NIJMR</a>
+              <a href="#board">Editorial Board</a>
+              <a href="#current">Current Issue</a>
+              <a href="#archive">Issue Archive</a>
+              <a href="#areas">Research Areas</a>
+              <a href="#policies">Ethics &amp; Policies</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">For Authors &amp; Reviewers</h4>
+            <div class="footer-col-links">
+              <a href="#submit">Submit Manuscript</a>
+              <a href="#guide">Author Guidelines</a>
+              <a href="#downloads">Templates &amp; Forms</a>
+              <a href="#fees">Publication Charges</a>
+              <a href="#lookup">Track Submission</a>
+              <a href="#join">Join as Reviewer</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-col-title">Publisher &amp; Support</h4>
+            <div class="footer-col-links">
+              <a href="#contact">Editorial Office</a>
+              <a href="#certs">Certificates &amp; Letters</a>
+              <a href="#help">Help &amp; FAQ</a>
+              <a href="#sitemap">Site Map</a>
+              <a href="#rms">Reviewer Login (RMS)</a>
+              <a href="#admin" style="color:#E8C77B;font-weight:600;margin-top:4px;">Editorial Admin Portal ↗</a>
+            </div>
           </div>
         </div>
+
         <div class="footer-bottom">
-          <span>NIJMR / Research journals &bull; ISSN: 2583-3480 &bull; Open Access CC BY 4.0</span>
-          <a href="#admin" class="btn-header-ghost" style="border-color:rgba(201,162,84,0.4);">Editorial admin ↗</a>
+          <span>&copy; 2026 Nexoresha International Journal of Multidisciplinary Research (NIJMR). All published articles licensed under CC BY 4.0.</span>
+          <span>ISSN: 2583-3480 &bull; Double-Blind Peer Reviewed &bull; Monthly Open Access</span>
         </div>
       </div>
     </footer>
@@ -496,11 +532,18 @@ function renderHome() {
             <a href="#current" class="btn-ci-explore">Explore Volume &amp; Articles ↗</a>
           </div>
 
-          <!-- Bottom-Right Editorial Highlights Card (Layer 3) -->
-          <div class="researchers-photo-card parallax-layer cascade-card cascade-3" data-depth="8">
-            <div style="font-size:10px;font-weight:700;letter-spacing:0.08em;color:var(--bg-burgundy);margin-bottom:6px;">EDITORIAL HIGHLIGHTS</div>
-            <div style="font-family:var(--font-serif);font-size:15px;font-weight:700;color:var(--ink);margin-bottom:6px;">Double-Blind Peer Review &amp; Rapid DOI Indexing</div>
-            <div style="font-size:12px;color:var(--ink-muted);">5 Specialized Journals &bull; Global Editorial Board</div>
+          <!-- Bottom-Right Peer Review & Editorial Rigor Card (Layer 3) -->
+          <div class="researchers-photo-card rigor-card parallax-layer cascade-card cascade-3" data-depth="8">
+            <div>
+              <div style="font-size:10px;font-weight:800;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;">Editorial Rigor &amp; Standards</div>
+              <div style="font-family:var(--font-display);font-size:14.5px;font-weight:800;color:var(--ink);margin-top:4px;">Double-Blind Peer Review</div>
+            </div>
+            <div class="rigor-grid">
+              <div class="rigor-item"><strong>21d</strong><span>Avg. First Decision</span></div>
+              <div class="rigor-item"><strong>2+</strong><span>Expert Reviewers</span></div>
+              <div class="rigor-item"><strong>100%</strong><span>Open Access</span></div>
+              <div class="rigor-item"><strong>5</strong><span>Active Journals</span></div>
+            </div>
           </div>
 
           <!-- Bottom-Left Overlapping Author Guide Card (Layer 4) -->
@@ -514,6 +557,21 @@ function renderHome() {
               <a href="#downloads" class="ag-pill-btn">Access Author Guide →</a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- International Indexing & Ethics Trust Band -->
+    <section class="indexing-band">
+      <div class="container indexing-inner">
+        <span class="indexing-label">Publishing Standards &amp; Governance</span>
+        <div class="indexing-badges">
+          <span class="indexing-badge"><b>✦</b> ISSN: 2583-3480</span>
+          <span class="indexing-badge"><b>✦</b> CC BY 4.0 Open Access</span>
+          <span class="indexing-badge"><b>✦</b> Double-Blind Peer Review</span>
+          <span class="indexing-badge"><b>✦</b> Crossref / DOI Ready</span>
+          <span class="indexing-badge"><b>✦</b> COPE-Aligned Ethics</span>
+          <span class="indexing-badge"><b>✦</b> Monthly Publication</span>
         </div>
       </div>
     </section>
@@ -571,27 +629,79 @@ function renderHome() {
           </div>
         </div>
 
-        <div class="card-surface">
-          <div class="eyebrow">WORKFLOW</div>
-          <h2 class="section-title" style="font-size:24px;margin-bottom:16px;">Publication process</h2>
-          ${[
-            { n: 1, title: 'Submit your manuscript', desc: 'Choose a journal and upload your paper.', route: 'submit' },
-            { n: 2, title: 'Follow peer review', desc: 'Check the decision using your paper ID.', route: 'lookup' },
-            { n: 3, title: 'Complete publication steps', desc: 'After acceptance, pay and send forms.', route: 'payOnline' },
-            { n: 4, title: 'Get your certificate', desc: 'Download your letter and certificate.', route: 'certs' }
-          ].map((s) => `
-            <div class="process-step-row" onclick="navigate('${s.route}')">
-              <div class="step-num-circle">${s.n}</div>
-              <div>
-                <div style="font-weight:800;color:var(--ink);font-size:15px;">${s.title}</div>
-                <div style="font-size:13px;color:var(--ink-muted);">${s.desc}</div>
-              </div>
+        <div class="card-surface workflow-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--border-warm);">
+            <div>
+              <div class="eyebrow" style="margin-bottom:4px;">AUTHOR WORKFLOW</div>
+              <h2 class="section-title" style="font-size:23px;margin:0;">Publication process</h2>
             </div>
-          `).join('')}
+            <span class="workflow-sla-pill">Avg. 21 Days</span>
+          </div>
+          <div class="workflow-timeline">
+            ${[
+              { n: 1, tag: 'Day 1', title: 'Submit your manuscript', desc: 'Choose a journal and upload your anonymized DOCX.', route: 'submit' },
+              { n: 2, tag: 'Days 3–21', title: 'Follow peer review', desc: 'Track double-blind screening & decisions by Paper ID.', route: 'lookup' },
+              { n: 3, tag: 'Post-Accept', title: 'Complete publication steps', desc: 'Pay APC after acceptance & submit signed forms.', route: 'payOnline' },
+              { n: 4, tag: 'Within 48h', title: 'Get your certificate', desc: 'Download DOI confirmation letter & PDF certificates.', route: 'certs' }
+            ].map((s, idx) => `
+              <div class="workflow-step-item stagger-item" style="--i:${idx};" onclick="navigate('${s.route}')">
+                <div class="workflow-node">${s.n}</div>
+                <div class="workflow-step-body">
+                  <div class="workflow-step-top">
+                    <strong class="workflow-step-title">${s.title}</strong>
+                    <span class="workflow-tag">${s.tag}</span>
+                  </div>
+                  <div class="workflow-step-desc">${s.desc}</div>
+                </div>
+                <span class="workflow-arrow">→</span>
+              </div>
+            `).join('')}
+          </div>
+          <div class="workflow-footer">
+            <span style="font-size:12px;color:var(--ink-soft);">No fee required at submission</span>
+            <a href="#submit" class="btn-primary-burgundy" style="padding:8px 16px;font-size:12.5px;">Start Submission ↗</a>
+          </div>
         </div>
       </div>
     </section>
   `;
+}
+
+const JOURNAL_SYMBOLS = {
+  'Computing Frontiers': `<svg viewBox="0 0 40 40" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <circle cx="10" cy="12" r="3"/><circle cx="30" cy="11" r="3"/><circle cx="20" cy="21" r="3.5"/><circle cx="11" cy="31" r="2.8"/><circle cx="29" cy="30" r="2.8"/>
+    <line x1="12.5" y1="13.5" x2="17.5" y2="18.5"/><line x1="27.5" y1="13" x2="22.8" y2="18.2"/><line x1="17.5" y1="23.5" x2="13" y2="28.8"/><line x1="22.6" y1="23.2" x2="27.2" y2="28"/><line x1="13" y1="12" x2="27" y2="11" stroke-dasharray="2 2"/>
+  </svg>`,
+  'Earth & Climate': `<svg viewBox="0 0 40 40" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <circle cx="20" cy="19" r="11"/>
+    <ellipse cx="20" cy="19" rx="5" ry="11"/>
+    <line x1="9" y1="19" x2="31" y2="19"/>
+    <path d="M10.5 14h19M10.5 24h19" opacity="0.7"/>
+    <path d="M7 34c3-2 6-2 9 0s6 2 9 0 6-2 8 0"/>
+  </svg>`,
+  'Molecular Systems': `<svg viewBox="0 0 40 40" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="20,7 29,12.2 29,22.8 20,28 11,22.8 11,12.2"/>
+    <circle cx="20" cy="17.5" r="4"/>
+    <circle cx="20" cy="7" r="2" fill="currentColor"/><circle cx="29" cy="12.2" r="2" fill="currentColor"/><circle cx="29" cy="22.8" r="2" fill="currentColor"/>
+    <line x1="20" y1="28" x2="20" y2="34"/><circle cx="20" cy="34.5" r="2"/>
+  </svg>`,
+  'Applied Physics': `<svg viewBox="0 0 40 40" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5">
+    <circle cx="20" cy="20" r="2.8" fill="currentColor"/>
+    <ellipse cx="20" cy="20" rx="14" ry="5.5"/>
+    <ellipse cx="20" cy="20" rx="14" ry="5.5" transform="rotate(60 20 20)"/>
+    <ellipse cx="20" cy="20" rx="14" ry="5.5" transform="rotate(-60 20 20)"/>
+  </svg>`,
+  'NIJMR': `<svg viewBox="0 0 40 40" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5">
+    <circle cx="20" cy="14" r="7.5"/>
+    <ellipse cx="20" cy="14" rx="3.4" ry="7.5"/>
+    <line x1="12.5" y1="14" x2="27.5" y2="14"/>
+    <path d="M6 20 C11 19, 16 21, 20 25 C24 21, 29 19, 34 20 L34 32 C29 31, 24 33, 20 35 C16 33, 11 31, 6 32 Z"/>
+    <line x1="20" y1="25" x2="20" y2="35"/>
+  </svg>`
+};
+
+function getJournalSymbol(name) {
+  return JOURNAL_SYMBOLS[name] || JOURNAL_SYMBOLS['NIJMR'];
 }
 
 function renderPaperRow(p, idx = 0) {
@@ -603,6 +713,7 @@ function renderPaperRow(p, idx = 0) {
           <span class="thumb-brand">NIJMR</span>
           <span class="thumb-dot">✦</span>
         </div>
+        <div class="thumb-symbol">${getJournalSymbol(p.journal)}</div>
         <div class="thumb-rule"></div>
         <div class="thumb-journal">${esc(p.journal)}</div>
         <div class="thumb-vol">VOL. 8 &bull; ${esc(String(p.year || 2026))}</div>
@@ -938,7 +1049,10 @@ function renderJournals() {
         ${others.map((j, idx) => `
           <div class="card-surface journal-card interactive-card spotlight-card stagger-item" style="--i:${idx+1};--journal-accent:${j.accent};">
             <div>
-              <div class="eyebrow">${esc(j.area)} &bull; ISSN ${esc(j.issn)}</div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px;">
+                <div class="eyebrow" style="margin:0;">${esc(j.area)} &bull; ISSN ${esc(j.issn)}</div>
+                <div class="journal-emblem-badge" style="background:${j.accent};">${getJournalSymbol(j.name)}</div>
+              </div>
               <h3 style="font-family:var(--font-display);font-size:22px;font-weight:800;margin:4px 0 8px;color:var(--bg-burgundy);">${esc(j.fullName)}</h3>
               <p style="font-size:13.5px;color:var(--ink-muted);margin:0;">${esc(j.description)}</p>
               <div class="journal-metrics-row">
@@ -1090,13 +1204,15 @@ function fillSamplePaper() {
 
 function renderSubmitStep2() {
   const d = state.draftSubmission;
+  const coAuthors = d.coAuthors || [];
   return `
     <div class="container page-section" style="max-width:860px;">
       <div class="eyebrow">STEP 2 OF 3 &bull; AUTHORS &amp; FILES</div>
       <h1 class="section-title" style="margin-bottom:16px;">Authors &amp; manuscript file</h1>
       ${renderWizardStepper(2)}
       <div class="card-surface stagger-item" style="--i:1;">
-        <div style="display:flex;justify-content:flex-end;margin-bottom:14px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+          <span class="eyebrow" style="margin:0;">CORRESPONDING AUTHOR</span>
           <button class="ag-pill-btn" onclick="fillSampleAuthor()">Fill sample author details</button>
         </div>
         <div class="form-grid">
@@ -1117,10 +1233,36 @@ function renderSubmitStep2() {
             <input class="input-control" type="email" value="${esc(d.authorEmail)}" oninput="state.draftSubmission.authorEmail=this.value" />
           </div>
         </div>
+        <div class="form-group">
+          <label class="form-label">Phone (include country code)</label>
+          <input class="input-control" placeholder="+91 98765 43210" value="${esc(d.phone || '')}" oninput="state.draftSubmission.phone=this.value" />
+        </div>
+
+        <div style="margin:18px 0;padding:16px;border-radius:14px;background:var(--bg-ivory);border:1px solid var(--border-warm);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
+            <span class="eyebrow" style="margin:0;">CO-AUTHORS (${coAuthors.length})</span>
+            <button type="button" class="filter-pill" onclick="state.draftSubmission.coAuthors.push('');render();">+ Add co-author</button>
+          </div>
+          ${coAuthors.length ? coAuthors.map((ca, idx) => `
+            <div style="display:flex;gap:8px;margin-bottom:8px;">
+              <input class="input-control" placeholder="Co-author ${idx + 1} full name" value="${esc(ca)}" oninput="state.draftSubmission.coAuthors[${idx}]=this.value" />
+              <button type="button" class="ag-pill-btn" onclick="state.draftSubmission.coAuthors.splice(${idx},1);render();">Remove</button>
+            </div>
+          `).join('') : '<div style="font-size:12.5px;color:var(--ink-soft);">No co-authors added yet.</div>'}
+        </div>
+
+        <div class="eyebrow" style="margin:14px 0 10px;">CONTACT ADDRESS</div>
+        <div class="form-group">
+          <label class="form-label">Address line</label>
+          <input class="input-control" value="${esc(d.address || '')}" oninput="state.draftSubmission.address=this.value" placeholder="Department, street address" />
+        </div>
         <div class="form-grid">
           <div class="form-group"><label class="form-label">City</label><input class="input-control" value="${esc(d.city)}" oninput="state.draftSubmission.city=this.value" /></div>
+          <div class="form-group"><label class="form-label">State or region</label><input class="input-control" value="${esc(d.state || '')}" oninput="state.draftSubmission.state=this.value" /></div>
           <div class="form-group"><label class="form-label">Country</label><input class="input-control" value="${esc(d.country)}" oninput="state.draftSubmission.country=this.value" /></div>
+          <div class="form-group"><label class="form-label">Postal code</label><input class="input-control" value="${esc(d.postalCode || '')}" oninput="state.draftSubmission.postalCode=this.value" /></div>
         </div>
+
         <div class="form-group">
           <label class="form-label">Upload manuscript (DOC or DOCX &bull; Up to 20 MB)</label>
           <div style="border:2px dashed #D5C8B5;border-radius:12px;padding:18px;text-align:center;background:var(--bg-ivory);">
@@ -1131,7 +1273,7 @@ function renderSubmitStep2() {
             </div>
           </div>
         </div>
-        <div style="display:flex;justify-content:space-between;margin-top:20px;">
+        <div style="display:flex;justify-content:space-between;margin-top:20px;flex-wrap:wrap;gap:10px;">
           <button class="btn-secondary-ivory" onclick="navigate('submit')">← Back</button>
           <button class="btn-primary-burgundy" onclick="navigate('confirm')">Review →</button>
         </div>
@@ -1146,8 +1288,13 @@ function fillSampleAuthor() {
     academicRole: 'Associate Professor',
     affiliation: 'National Institute of Engineering',
     authorEmail: 'kavya.sharma@nie.example.edu',
+    phone: '+91 98765 43210',
+    coAuthors: ['Rohan Deshmukh'],
+    address: 'Block C, Computer Engineering Dept.',
     city: 'Pune',
+    state: 'Maharashtra',
     country: 'India',
+    postalCode: '411005',
     fileName: 'manuscript.docx'
   });
   render();
@@ -1582,7 +1729,10 @@ function renderForms() {
           <div class="form-group"><label class="form-label">Signed undertaking form</label><input id="form-und" class="input-control" value="undertaking-signed.pdf" /></div>
           <div class="form-group"><label class="form-label">Signed copyright form</label><input id="form-cop" class="input-control" value="copyright-signed.pdf" /></div>
         </div>
-        <button class="btn-primary-burgundy" onclick="submitForms('${m.id}')">Submit documents ↗</button>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn-primary-burgundy" onclick="submitForms('${m.id}')">Submit documents ↗</button>
+          <button type="button" class="filter-pill" onclick="document.getElementById('form-und').value='undertaking-sample-signed.pdf';document.getElementById('form-cop').value='copyright-sample-signed.pdf';toast('Sample signed documents loaded.');">Use sample documents</button>
+        </div>
       </div>
     </div>
   `;
@@ -1931,47 +2081,9 @@ function renderInfoPage(route) {
 
       <div class="home-split-grid">
         <div class="card-surface spotlight-card stagger-item" style="--i:1;">
-          ${info.fees ? `
-            <div class="eyebrow">FEE COMPARISON (AFTER ACCEPTANCE ONLY)</div>
-            <div class="fee-grid">
-              <div class="fee-card">
-                <div style="font-size:11px;font-weight:800;letter-spacing:0.08em;color:var(--gold);">INDIAN AUTHORS</div>
-                <div class="fee-price">₹599</div>
-                <p style="font-size:13px;color:var(--ink-muted);margin:0 0 14px;">Includes DOI registration, open-access hosting, PDF article &amp; certificates.</p>
-                <a href="#payOnline" onclick="state.payRegion='India'" class="btn-primary-burgundy" style="padding:8px 16px;font-size:12.5px;">Pay India Fee →</a>
-              </div>
-              <div class="fee-card featured">
-                <div style="font-size:11px;font-weight:800;letter-spacing:0.08em;color:#E8C77B;">INTERNATIONAL AUTHORS</div>
-                <div class="fee-price">US$40</div>
-                <p style="font-size:13px;color:#DCE8E0;margin:0 0 14px;">Includes DOI registration, open-access hosting, PDF article &amp; certificates.</p>
-                <a href="#payOnline" onclick="state.payRegion='International'" class="btn-ci-explore">Pay International Fee →</a>
-              </div>
-            </div>
-          ` : ''}
+          ${renderInfoCustomBody(route, info)}
 
-          ${info.downloads ? `
-            <div class="eyebrow">DIRECT DOWNLOADS</div>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 22px;">
-              <a href="/api/download/template" class="btn-primary-burgundy">NIJMR-Manuscript.docx ↓</a>
-              <a href="/api/download/form/undertaking" class="btn-secondary-ivory">Undertaking Form PDF ↓</a>
-              <a href="/api/download/form/copyright" class="btn-secondary-ivory">Copyright Form PDF ↓</a>
-            </div>
-          ` : ''}
-
-          ${info.boxes ? `
-            <div class="eyebrow">KEY DETAILS</div>
-            <div class="info-box-grid">
-              ${info.boxes.map((b) => `
-                <${b.link ? `a href="${b.link}"` : 'div'} class="info-box" style="display:block;">
-                  <div class="info-box-icon ${b.forest ? 'forest' : ''}">${b.icon}</div>
-                  <h4>${esc(b.title)}</h4>
-                  <p>${esc(b.text)}</p>
-                </${b.link ? 'a' : 'div'}>
-              `).join('')}
-            </div>
-          ` : ''}
-
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;padding-top:16px;border-top:1px solid var(--border-warm);">
             <a href="#submit" class="btn-primary-burgundy">Submit Manuscript ↗</a>
             <a href="#explore" class="btn-secondary-ivory">Explore Papers</a>
           </div>
@@ -1987,6 +2099,389 @@ function renderInfoPage(route) {
         </aside>
       </div>
     </div>
+  `;
+}
+
+function toggleGuideCheck(idx) {
+  if (!state.guideChecks) state.guideChecks = {};
+  state.guideChecks[idx] = !state.guideChecks[idx];
+  const row = document.querySelector(`.checklist-row[data-idx="${idx}"]`);
+  if (row) row.classList.toggle('checked', !!state.guideChecks[idx]);
+  const total = 6;
+  const done = Object.values(state.guideChecks).filter(Boolean).length;
+  const pct = Math.round((done / total) * 100);
+  const label = document.getElementById('guide-check-label');
+  const bar = document.getElementById('guide-check-bar');
+  if (label) label.textContent = `${done} / ${total} ready`;
+  if (bar) bar.style.width = `${pct}%`;
+}
+
+function renderInfoCustomBody(route, info) {
+  if (route === 'guide') {
+    const checks = [
+      'Author names, affiliations, and grant IDs removed for double-blind review',
+      'Abstract is strictly between 150 and 250 words with quantitative findings',
+      '4 to 6 concise subject keywords listed immediately below the abstract',
+      '12 pt readable serif font, double-spaced, 1-inch margins on all sides',
+      'All figures exported at 300 DPI+ with sequential captions and citations',
+      'References formatted consistently in APA 7th or IEEE numbered style'
+    ];
+    const done = Object.values(state.guideChecks || {}).filter(Boolean).length;
+    const pct = Math.round((done / checks.length) * 100);
+    return `
+      <div class="eyebrow">MANUSCRIPT PAGE BLUEPRINT</div>
+      <h3 style="font-family:var(--font-display);font-size:19px;margin:2px 0 8px;color:var(--bg-burgundy);">Visual Formatting Anatomy</h3>
+      <p style="font-size:13.5px;color:var(--ink-muted);margin:0 0 12px;">Follow this exact layout structure so your manuscript clears initial editorial screening on the first pass.</p>
+      <div class="guide-blueprint-grid">
+        <div class="ms-page-mockup" aria-label="Manuscript page layout mockup">
+          <div class="ms-margin-guide">
+            <span class="ms-margin-label">1-INCH MARGIN</span>
+            <div class="ms-block">Title (16 pt Bold, ≤ 18 words)</div>
+            <div class="ms-line" style="width:65%;margin-bottom:8px;"></div>
+            <div class="ms-block alt">Abstract (150–250 words)</div>
+            <div class="ms-line"></div>
+            <div class="ms-line" style="width:92%;"></div>
+            <div class="ms-line" style="width:84%;margin-bottom:8px;"></div>
+            <div class="ms-block" style="background:#FAF5E9;border-left-color:#B68D40;color:#7A5820;">Keywords: 4–6 terms</div>
+            <div class="ms-block">1. Introduction &amp; Methods</div>
+            <div class="ms-line"></div>
+            <div class="ms-line" style="width:95%;"></div>
+            <div class="ms-line" style="width:76%;margin-bottom:8px;"></div>
+            <div class="ms-block alt">Figures (300 DPI) &amp; Tables</div>
+            <div class="ms-line" style="width:88%;margin-bottom:8px;"></div>
+            <div class="ms-block">References (APA / IEEE)</div>
+            <div class="ms-line" style="width:82%;"></div>
+          </div>
+        </div>
+        <div style="min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch;">
+          <table class="data-table" style="margin-top:0;">
+            <thead>
+              <tr><th>Section</th><th>Requirement</th><th>Target Limit</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>File Format</strong></td><td>Editable Microsoft Word (.DOCX)</td><td>&le; 15 MB</td></tr>
+              <tr><td><strong>Typography</strong></td><td>12 pt serif, double-spaced, A4/Letter</td><td>1-inch margins</td></tr>
+              <tr><td><strong>Title</strong></td><td>Concise, descriptive, no abbreviations</td><td>8–18 words</td></tr>
+              <tr><td><strong>Abstract</strong></td><td>Context, gap, method, key results</td><td>150–250 words</td></tr>
+              <tr><td><strong>Body Text</strong></td><td>Original Research / Review / Brief</td><td>3,000–8,000 words</td></tr>
+              <tr><td><strong>Anonymization</strong></td><td>Strip author metadata &amp; emails</td><td>Required</td></tr>
+            </tbody>
+          </table>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+            <a href="/api/download/template" class="btn-primary-burgundy" style="padding:8px 16px;font-size:12.5px;">Download Word Template (.DOCX) ↓</a>
+            <a href="#downloads" class="btn-secondary-ivory" style="padding:8px 14px;font-size:12.5px;">All Forms &amp; Templates</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="eyebrow" style="margin-top:8px;">INTERACTIVE PRE-SUBMISSION CHECKLIST</div>
+      <div class="checklist-box">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;flex-wrap:wrap;">
+          <strong style="font-size:14px;color:var(--bg-burgundy);">Verify before uploading your file</strong>
+          <span id="guide-check-label" class="workflow-sla-pill">${done} / ${checks.length} ready</span>
+        </div>
+        <div class="speed-track" style="height:8px;margin-bottom:12px;">
+          <div id="guide-check-bar" class="speed-fill" style="width:${pct}%;background:linear-gradient(90deg,#B68D40,#4A151B);animation:none;transition:width 0.3s ease;"></div>
+        </div>
+        ${checks.map((c, idx) => `
+          <label class="checklist-row ${(state.guideChecks && state.guideChecks[idx]) ? 'checked' : ''}" data-idx="${idx}">
+            <input type="checkbox" ${(state.guideChecks && state.guideChecks[idx]) ? 'checked' : ''} onchange="toggleGuideCheck(${idx})" />
+            <span>${esc(c)}</span>
+          </label>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  if (route === 'peer') {
+    const stages = [
+      { day: 'Day 1', title: 'Submission', desc: 'Manuscript uploaded & assigned Paper ID.', cls: '' },
+      { day: 'Day 3', title: 'Screening', desc: 'Scope, ethics & plagiarism similarity check.', cls: 'forest' },
+      { day: 'Days 4–17', title: 'Blind Review', desc: 'Evaluated independently by 2+ specialists.', cls: '' },
+      { day: 'Day 21', title: 'Decision', desc: 'Accept, Revise, or Decline with feedback.', cls: 'forest' },
+      { day: 'Within 48h', title: 'Publish & DOI', desc: 'Live open-access article & PDF certificate.', cls: '' }
+    ];
+    return `
+      <div class="eyebrow">END-TO-END REVIEW FLOWCHART</div>
+      <h3 style="font-family:var(--font-display);font-size:19px;margin:2px 0 8px;color:var(--bg-burgundy);">5-Stage Double-Blind Peer Review</h3>
+      <div class="flow-diagram">
+        ${stages.map((s) => `
+          <div class="flow-node ${s.cls}">
+            <span class="flow-day">${esc(s.day)}</span>
+            <h4>${esc(s.title)}</h4>
+            <p>${esc(s.desc)}</p>
+          </div>
+        `).join('')}
+      </div>
+
+      <div class="eyebrow" style="margin-top:20px;">IDENTITY SEPARATION ARCHITECTURE</div>
+      <div class="blind-shield-grid">
+        <div class="info-box" style="margin:0;">
+          <div class="info-box-icon">A</div>
+          <h4>Author Identity Masked</h4>
+          <p>Reviewers never see author names, affiliations, emails, or grant identifiers during evaluation.</p>
+        </div>
+        <div class="shield-hub">
+          <div style="font-size:18px;margin-bottom:4px;">⛨</div>
+          <div>Editorial</div>
+          <div style="color:#E8C77B;">Firewall</div>
+        </div>
+        <div class="info-box" style="margin:0;">
+          <div class="info-box-icon forest">R</div>
+          <h4>Reviewer Identity Masked</h4>
+          <p>Authors receive constructive, rubric-scored comments without revealing referee identities.</p>
+        </div>
+      </div>
+
+      <div class="info-box-grid" style="margin-top:16px;">
+        ${(info.boxes || []).map((b) => `
+          <div class="info-box">
+            <div class="info-box-icon ${b.forest ? 'forest' : ''}">${b.icon}</div>
+            <h4>${esc(b.title)}</h4>
+            <p>${esc(b.text)}</p>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  if (route === 'about') {
+    const journals = [
+      { name: 'Computing Frontiers', desc: 'AI, GNNs, distributed & edge systems' },
+      { name: 'Earth & Climate', desc: 'Hydrology, urban heat & ecology' },
+      { name: 'Molecular Systems', desc: 'Genomics, regeneration & bio-systems' },
+      { name: 'Applied Physics', desc: 'Photonics, thin-film & quantum sensing' }
+    ];
+    return `
+      <div class="eyebrow">UMBRELLA EDITORIAL ARCHITECTURE</div>
+      <h3 style="font-family:var(--font-display);font-size:19px;margin:2px 0 10px;color:var(--bg-burgundy);">One Flagship Journal &bull; Four Specialist Imprints</h3>
+      <div style="background:linear-gradient(135deg,#3E0F15,#26070B);border:1px solid rgba(201,162,84,0.45);border-radius:14px;padding:18px 20px;color:#FAF8F5;display:flex;align-items:center;gap:14px;margin-bottom:14px;">
+        <div class="journal-emblem-badge" style="background:rgba(201,162,84,0.16);">${getJournalSymbol('NIJMR')}</div>
+        <div>
+          <div style="font-size:10.5px;font-weight:800;letter-spacing:0.1em;color:#E8C77B;">FLAGSHIP PORTAL &bull; ISSN: 2583-3480</div>
+          <div style="font-family:var(--font-display);font-size:17px;font-weight:800;">Nexoresha International Journal of Multidisciplinary Research</div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:22px;">
+        ${journals.map((j) => `
+          <a href="#explore" class="info-box" style="display:flex;flex-direction:row;align-items:center;gap:12px;padding:14px;">
+            <div class="journal-emblem-badge" style="background:${journalThumbColor(j.name)};width:40px;height:40px;">${getJournalSymbol(j.name)}</div>
+            <div>
+              <h4 style="margin:0 0 2px;font-size:13.5px;">${esc(j.name)}</h4>
+              <p style="margin:0;font-size:12px;">${esc(j.desc)}</p>
+            </div>
+          </a>
+        `).join('')}
+      </div>
+
+      <div class="eyebrow">CORE EDITORIAL PILLARS</div>
+      <div class="info-box-grid">
+        ${(info.boxes || []).map((b) => `
+          <div class="info-box">
+            <div class="info-box-icon ${b.forest ? 'forest' : ''}">${b.icon}</div>
+            <h4>${esc(b.title)}</h4>
+            <p>${esc(b.text)}</p>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  if (route === 'fees' || route === 'india' || route === 'international') {
+    const breakdown = [
+      ['Peer Review & Screening Infrastructure', 35, '#4A151B'],
+      ['DOI Minting & Indexing Metadata', 25, '#B68D40'],
+      ['Copyediting & Archival Typesetting', 25, '#1D3C2B'],
+      ['Open-Access Hosting & Preservation', 15, '#6B5E59']
+    ];
+    return `
+      <div class="eyebrow">FEE COMPARISON (AFTER ACCEPTANCE ONLY)</div>
+      <div class="fee-grid">
+        <div class="fee-card">
+          <div style="font-size:11px;font-weight:800;letter-spacing:0.08em;color:var(--gold);">INDIAN AUTHORS</div>
+          <div class="fee-price">₹599</div>
+          <p style="font-size:13px;color:var(--ink-muted);margin:0 0 14px;">Includes DOI registration, open-access hosting, PDF article &amp; certificates.</p>
+          <a href="#payOnline" onclick="state.payRegion='India'" class="btn-primary-burgundy" style="padding:8px 16px;font-size:12.5px;">Pay India Fee →</a>
+        </div>
+        <div class="fee-card featured">
+          <div style="font-size:11px;font-weight:800;letter-spacing:0.08em;color:#E8C77B;">INTERNATIONAL AUTHORS</div>
+          <div class="fee-price">US$40</div>
+          <p style="font-size:13px;color:#DCE8E0;margin:0 0 14px;">Includes DOI registration, open-access hosting, PDF article &amp; certificates.</p>
+          <a href="#payOnline" onclick="state.payRegion='International'" class="btn-ci-explore">Pay International Fee →</a>
+        </div>
+      </div>
+
+      <div class="eyebrow" style="margin-top:22px;">HOW YOUR APC IS ALLOCATED</div>
+      <div class="speed-bar-box">
+        ${breakdown.map(([label, pct, color]) => `
+          <div class="speed-row">
+            <div class="speed-meta">
+              <span>${esc(label)}</span>
+              <span style="color:${color};font-variant-numeric:tabular-nums;">${pct}%</span>
+            </div>
+            <div class="speed-track">
+              <div class="speed-fill" style="width:${pct}%;background:${color};"></div>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  if (route === 'areas') {
+    const allPapers = state.db.papers || [];
+    const matrix = [
+      { area: 'Computer science', journal: 'Computing Frontiers', tags: ['AI & ML', 'Graph Networks', 'Edge Systems'] },
+      { area: 'Earth science', journal: 'Earth & Climate', tags: ['Urban Heat', 'Hydrology', 'Climate'] },
+      { area: 'Life sciences', journal: 'Molecular Systems', tags: ['Genomics', 'Biomedicine', 'Ecology'] },
+      { area: 'Physics', journal: 'Applied Physics', tags: ['Photonics', 'Thin Films', 'Quantum'] },
+      { area: 'Multidisciplinary', journal: 'NIJMR', tags: ['Policy', 'Sustainability', 'Education'] }
+    ];
+    return `
+      <div class="eyebrow">5-DISCIPLINE VISUAL MATRIX</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:10px;">
+        ${matrix.map((m) => {
+          const count = allPapers.filter((p) => p.area === m.area).length;
+          return `
+            <a href="#explore?area=${encodeURIComponent(m.area)}" class="info-box interactive-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:12px;">
+              <div>
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+                  <div class="journal-emblem-badge" style="background:${journalThumbColor(m.journal)};width:40px;height:40px;">${getJournalSymbol(m.journal)}</div>
+                  <span class="workflow-sla-pill">${count} ${count === 1 ? 'paper' : 'papers'}</span>
+                </div>
+                <h4 style="margin:0 0 4px;">${esc(m.area)}</h4>
+                <div style="font-size:11.5px;color:var(--ink-soft);margin-bottom:8px;">Imprint: <strong>${esc(m.journal)}</strong></div>
+                <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                  ${m.tags.map((t) => `<span class="workflow-tag">${esc(t)}</span>`).join('')}
+                </div>
+              </div>
+              <span style="font-size:12px;font-weight:700;color:var(--bg-burgundy);">Browse discipline →</span>
+            </a>
+          `;
+        }).join('')}
+      </div>
+    `;
+  }
+
+  if (route === 'downloads') {
+    const docs = [
+      { badge: 'DOCX', cls: '', title: 'Manuscript Template', desc: 'Pre-styled Word file with headings, margin guides & citation samples.', href: '/api/download/template', btn: 'Download .DOCX ↓' },
+      { badge: 'PDF', cls: 'pdf', title: 'Undertaking Form', desc: 'Originality & authorship declaration required after formal acceptance.', href: '/api/download/form/undertaking', btn: 'Download PDF ↓' },
+      { badge: 'PDF', cls: 'pdf', title: 'Copyright Agreement', desc: 'CC BY 4.0 open-access publishing license for accepted manuscripts.', href: '/api/download/form/copyright', btn: 'Download PDF ↓' }
+    ];
+    return `
+      <div class="eyebrow">OFFICIAL DOCUMENT SHELF</div>
+      <div class="doc-shelf-grid">
+        ${docs.map((d) => `
+          <div class="doc-card">
+            <div>
+              <div class="doc-sheet">
+                <span class="doc-badge ${d.cls}">${esc(d.badge)}</span>
+                <div>
+                  <div class="ms-line" style="width:100%;"></div>
+                  <div class="ms-line" style="width:76%;"></div>
+                  <div class="ms-line" style="width:88%;"></div>
+                </div>
+              </div>
+              <h4 style="font-family:var(--font-display);font-size:15px;margin:0 0 6px;color:var(--bg-burgundy);">${esc(d.title)}</h4>
+              <p style="font-size:12.5px;color:var(--ink-muted);margin:0 0 14px;line-height:1.45;">${esc(d.desc)}</p>
+            </div>
+            <a href="${d.href}" class="btn-secondary-ivory" style="padding:7px 12px;font-size:12px;text-align:center;">${esc(d.btn)}</a>
+          </div>
+        `).join('')}
+      </div>
+      <div class="info-box" style="display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#EEF4F0;border-color:#C7DCD0;">
+        <div>
+          <span class="doc-badge cert" style="margin-bottom:6px;">CERTIFICATES</span>
+          <h4 style="margin:0 0 2px;">Looking for a published certificate?</h4>
+          <p style="margin:0;font-size:12.5px;">Search by Paper ID or DOI to download official author certificates &amp; acceptance letters.</p>
+        </div>
+        <a href="#certs" class="btn-primary-burgundy" style="padding:8px 16px;font-size:12.5px;">Find Certificates →</a>
+      </div>
+    `;
+  }
+
+  if (route === 'fast') {
+    return `
+      <div class="eyebrow">TURNAROUND SPEED COMPARISON</div>
+      <h3 style="font-family:var(--font-display);font-size:19px;margin:2px 0 8px;color:var(--bg-burgundy);">Standard Journal vs. NIJMR Rapid Track</h3>
+      <div class="speed-bar-box">
+        <div class="speed-row">
+          <div class="speed-meta">
+            <span>Traditional Print/Online Journal</span>
+            <span style="color:#8A7C76;">90–120 days avg.</span>
+          </div>
+          <div class="speed-track">
+            <div class="speed-fill" style="width:96%;background:#B5A99D;"></div>
+          </div>
+        </div>
+        <div class="speed-row">
+          <div class="speed-meta">
+            <span style="color:#4A151B;">NIJMR Rapid Double-Blind Track</span>
+            <span style="color:#1D3C2B;">~21 days avg.</span>
+          </div>
+          <div class="speed-track">
+            <div class="speed-fill" style="width:22%;background:linear-gradient(90deg,#1D3C2B,#B68D40);"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="eyebrow">3-STAGE RAPID SCHEDULE</div>
+      <div class="info-box-grid">
+        ${(info.boxes || []).map((b) => `
+          <div class="info-box">
+            <div class="info-box-icon ${b.forest ? 'forest' : ''}">${b.icon}</div>
+            <h4>${esc(b.title)}</h4>
+            <p>${esc(b.text)}</p>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  if (route === 'doi') {
+    return `
+      <div class="eyebrow">DOI ANATOMY &amp; RESOLUTION</div>
+      <h3 style="font-family:var(--font-display);font-size:19px;margin:2px 0 8px;color:var(--bg-burgundy);">How Every NIJMR DOI Is Constructed</h3>
+      <div class="doi-anatomy">
+        <div class="doi-part">
+          <div class="doi-code">https://doi.org/</div>
+          <div class="doi-label">Global Resolver Proxy URL</div>
+        </div>
+        <div class="doi-part gold">
+          <div class="doi-code">10.5281</div>
+          <div class="doi-label">NIJMR / Registry Prefix</div>
+        </div>
+        <div class="doi-part forest">
+          <div class="doi-code">/nijmr.2026.81204</div>
+          <div class="doi-label">Journal &bull; Year &bull; Vol/Issue/ID</div>
+        </div>
+      </div>
+      <div class="info-box-grid">
+        ${(info.boxes || []).map((b) => `
+          <div class="info-box">
+            <div class="info-box-icon ${b.forest ? 'forest' : ''}">${b.icon}</div>
+            <h4>${esc(b.title)}</h4>
+            <p>${esc(b.text)}</p>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  return `
+    ${info.boxes ? `
+      <div class="eyebrow">KEY DETAILS</div>
+      <div class="info-box-grid">
+        ${info.boxes.map((b) => `
+          <${b.link ? `a href="${b.link}"` : 'div'} class="info-box" style="display:block;">
+            <div class="info-box-icon ${b.forest ? 'forest' : ''}">${b.icon}</div>
+            <h4>${esc(b.title)}</h4>
+            <p>${esc(b.text)}</p>
+          </${b.link ? 'a' : 'div'}>
+        `).join('')}
+      </div>
+    ` : ''}
   `;
 }
 
@@ -2159,7 +2654,10 @@ function renderBoard() {
             <h1 class="banner-title">Editorial board</h1>
             <p class="banner-desc">International editors and domain specialists guiding double-blind peer review across NIJMR journals.</p>
           </div>
-          <a href="#join" class="btn-ci-explore" style="background:rgba(201,162,84,0.22);border-color:#E8C77B;">Join as a reviewer ↗</a>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="#rms" class="btn-ci-explore">Log in to RMS</a>
+            <a href="#join" class="btn-ci-explore" style="background:rgba(201,162,84,0.22);border-color:#E8C77B;">Join as a reviewer ↗</a>
+          </div>
         </div>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;">
@@ -2172,6 +2670,31 @@ function renderBoard() {
             <div style="font-size:12px;color:var(--ink-soft);margin-top:6px;">${esc(b.affiliation)}</div>
           </div>
         `).join('')}
+      </div>
+    </div>
+  `;
+}
+
+function renderRoles() {
+  return `
+    <div class="container page-section" style="max-width:980px;">
+      <div class="page-hero-banner spotlight-card spotlight-dark stagger-item" style="--i:0;">
+        <div class="banner-flex">
+          <div>
+            <div class="banner-eyebrow">✦ PEER REVIEWER PROGRAMME</div>
+            <h1 class="banner-title">Reviewer roles &amp; benefits</h1>
+            <p class="banner-desc">How NIJMR reviewers uphold research integrity, deliver constructive evaluations, and earn academic recognition.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="#join" class="btn-ci-explore" style="background:rgba(201,162,84,0.22);border-color:#E8C77B;">Apply as Reviewer ↗</a>
+            <a href="#rms" class="btn-ci-explore">Log in to RMS</a>
+          </div>
+        </div>
+      </div>
+      <div class="info-box-grid cols-3 stagger-item" style="--i:1;">
+        <div class="info-box"><div class="info-box-icon">01</div><h4>Accepting Invitations</h4><p>Respond within 3 days based on expertise and disclose any potential conflicts of interest.</p></div>
+        <div class="info-box"><div class="info-box-icon forest">02</div><h4>Constructive Reports</h4><p>Evaluate novelty, methodology, reproducibility, clarity, and ethical compliance within 14 days.</p></div>
+        <div class="info-box"><div class="info-box-icon">03</div><h4>Benefits &amp; Certificates</h4><p>Receive annual Reviewer Recognition Certificates, board promotion pathways, and APC waivers.</p></div>
       </div>
     </div>
   `;
@@ -2191,6 +2714,10 @@ function renderJoinReviewer() {
         <div class="info-box"><div class="info-box-icon">◎</div><h4>Flexible Load</h4><p>Accept or decline review invitations based on your schedule.</p></div>
       </div>
       <div class="card-surface spotlight-card stagger-item" style="--i:2;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
+          <span class="eyebrow" style="margin:0;">APPLICATION FORM</span>
+          <button type="button" class="ag-pill-btn" onclick="fillSampleReviewer()">Fill sample details</button>
+        </div>
         <div class="form-grid">
           <div class="form-group"><label class="form-label">Full name</label><input id="jr-name" class="input-control" /></div>
           <div class="form-group"><label class="form-label">Institutional email</label><input id="jr-email" class="input-control" /></div>
@@ -2203,10 +2730,24 @@ function renderJoinReviewer() {
         </div>
         <div class="form-group"><label class="form-label">Expertise &amp; research experience</label><textarea id="jr-exp" class="input-control" rows="3"></textarea></div>
         <div class="form-group"><label class="form-label">ORCID or profile link</label><input id="jr-orcid" class="input-control" placeholder="https://orcid.org/0000-..." /></div>
+        <label style="display:flex;gap:10px;align-items:center;margin:14px 0 18px;padding:12px;background:var(--bg-ivory);border-radius:10px;font-size:13px;">
+          <input type="checkbox" id="jr-conf" checked />
+          <span>I agree to uphold double-blind confidentiality and ethical review guidelines.</span>
+        </label>
         <button class="btn-primary-burgundy" onclick="submitReviewerApp()">Submit application ↗</button>
       </div>
     </div>
   `;
+}
+
+function fillSampleReviewer() {
+  document.getElementById('jr-name').value = 'Dr. Siddharth Mehta';
+  document.getElementById('jr-email').value = 's.mehta@iisc.example.edu';
+  document.getElementById('jr-aff').value = 'Indian Institute of Science';
+  document.getElementById('jr-area').value = 'Computer science';
+  document.getElementById('jr-exp').value = 'Distributed systems, graph neural networks, and sustainable edge computing (12+ published papers).';
+  document.getElementById('jr-orcid').value = 'https://orcid.org/0000-0002-1825-0097';
+  toast('Sample reviewer details filled.');
 }
 
 async function submitReviewerApp() {
@@ -2536,12 +3077,19 @@ function renderAdminScreen() {
         </div>
         <span class="status-pill status-${esc(m.status)}">${esc(m.status)}</span>
       </div>
-      <p style="margin:18px 0;color:var(--ink-muted);line-height:1.65;">${esc(m.abstract)}</p>
+      <div class="info-box" style="margin:14px 0 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <div>
+          <div class="eyebrow" style="margin:0;">MANUSCRIPT FILE &bull; v1</div>
+          <strong style="font-size:14px;">${esc(m.fileName || 'manuscript.docx')}</strong>
+        </div>
+        <a href="/api/download/article/${m.id}" class="filter-pill">Download PDF preview ↓</a>
+      </div>
+      <p style="margin:12px 0 20px;color:var(--ink-muted);line-height:1.65;">${esc(m.abstract)}</p>
 
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;">
-        ${m.status === 'Screening' ? `<a href="#assign?id=${m.id}" class="btn-primary-burgundy">Assign reviewers →</a>` : ''}
+        ${m.status === 'Screening' ? `<a href="#assign?id=${m.id}" class="btn-primary-burgundy">Assign reviewers →</a><a href="#decision?id=${m.id}" class="btn-secondary-ivory">Return to author</a>` : ''}
         ${m.status === 'In review' ? `<button class="btn-primary-burgundy" onclick="loadSampleReports('${m.id}')">Load sample reports</button>` : ''}
-        ${['Decision due', 'Screening', 'In review'].includes(m.status) ? `<a href="#decision?id=${m.id}" class="btn-secondary-ivory">Make decision</a>` : ''}
+        ${['Decision due', 'In review'].includes(m.status) ? `<a href="#decision?id=${m.id}" class="btn-secondary-ivory">Make decision</a>` : ''}
         ${m.status === 'Accepted' ? `<a href="#publish?id=${m.id}" class="btn-primary-burgundy">Prepare publication →</a>` : ''}
         ${m.status === 'Published' ? `<a href="#article?id=art-104" class="btn-primary-burgundy">Read paper ↗</a>` : ''}
       </div>
@@ -2712,9 +3260,12 @@ function renderAdminCatalog() {
     <h1 class="section-title" style="margin-bottom:18px;">Journal management</h1>
     <div class="quick-cards-grid">
       ${state.db.journals.filter((j) => j.id !== 'nijmr').map((j) => `
-        <div class="card-surface">
-          <div class="eyebrow">${esc(j.area)}</div>
-          <h3 style="font-family:var(--font-serif);font-size:22px;margin:4px 0 8px;">${esc(j.name)}</h3>
+        <div class="card-surface interactive-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px;">
+            <div class="eyebrow" style="margin:0;">${esc(j.area)}</div>
+            <div class="journal-emblem-badge" style="background:${j.accent};">${getJournalSymbol(j.name)}</div>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:22px;font-weight:800;margin:4px 0 8px;">${esc(j.name)}</h3>
           <p style="font-size:13px;color:var(--ink-muted);margin-bottom:14px;">${esc(j.description)}</p>
           <button class="ag-pill-btn" onclick="state.adminJournalFilter='${esc(j.name)}';state.adminInboxFilter='All';navigate('inbox');">View submissions →</button>
         </div>
@@ -2778,7 +3329,7 @@ function render() {
   else if (r === 'menu') pageHtml = renderMobileMenu();
   else if (r === 'board') pageHtml = renderBoard();
   else if (r === 'join') pageHtml = renderJoinReviewer();
-  else if (r === 'roles') pageHtml = renderInfoPage('peer');
+  else if (r === 'roles') pageHtml = renderRoles();
   else if (r === 'rms') pageHtml = renderRmsLogin();
   else if (r === 'reviewDesk') pageHtml = renderReviewDesk();
   else if (r === 'reviewForm') pageHtml = renderReviewForm();
