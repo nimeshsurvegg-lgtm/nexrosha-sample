@@ -2090,12 +2090,27 @@ button, input, select, textarea { font-family: inherit; }
     flex-wrap: wrap;
     margin-bottom: 14px;
   }
-  .hero-showcase { gap: 14px; padding-top: 6px; }
+  .hero-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .hero-showcase {
+    display: contents;
+  }
   .hero-showcase .book-stage {
-    padding: 8px 0 18px;
+    order: -1;
+    padding: 6px 0 18px;
     min-height: 235px;
     align-items: center;
+    margin-bottom: 4px;
   }
+  .hero-grid > div:first-child {
+    order: 0;
+  }
+  .hero-showcase .current-issue-hero-card { order: 1; }
+  .hero-showcase .author-guide-hero-card { order: 2; }
+  .hero-showcase .researchers-photo-card { order: 3; }
   .hero-showcase .book-pedestal {
     width: 196px;
     height: 92px;
