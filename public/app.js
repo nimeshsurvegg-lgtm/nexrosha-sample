@@ -300,7 +300,13 @@ function renderPublicChrome(innerHtml) {
           <button onclick="openSearchModal()" class="btn-header-ghost">${ICONS.search} ⌘K</button>
         </div>
 
-        <button class="mobile-menu-btn" onclick="navigate('menu')">☰ Main menu</button>
+        <div class="mobile-header-actions">
+          <button class="mobile-icon-btn" type="button" aria-label="Search papers" onclick="openSearchModal()">${ICONS.search}</button>
+          <button class="mobile-menu-btn" type="button" aria-label="Open navigation menu" onclick="navigate('menu')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="15" y2="17"/></svg>
+            <span>Menu</span>
+          </button>
+        </div>
       </header>
     </div>
 
@@ -2622,18 +2628,114 @@ function renderSitemap() {
 }
 
 function renderMobileMenu() {
+  const savedCount = (state.db.savedIds || []).length;
+  const msgCount = (state.db.messages || []).length;
+  const sections = [
+    {
+      heading: 'DISCOVER RESEARCH',
+      links: [
+        { label: 'Journal Home', route: 'home', tag: '' },
+        { label: 'Explore Papers', route: 'explore', tag: `${(state.db.papers || []).length}` },
+        { label: 'Current Issue', route: 'current', tag: 'Vol. 8' },
+        { label: 'Issue Archive', route: 'archive', tag: '' },
+        { label: 'Specialist Journals', route: 'journals', tag: '4' },
+        { label: 'Call for Papers', route: 'call', tag: 'Open', hot: true },
+        { label: 'Research Areas', route: 'areas', tag: '' }
+      ]
+    },
+    {
+      heading: 'FOR AUTHORS',
+      links: [
+        { label: 'Author Guidelines', route: 'guide', tag: 'Blueprint' },
+        { label: 'Peer Review Process', route: 'peer', tag: '21d' },
+        { label: 'Downloads & Forms', route: 'downloads', tag: 'DOCX' },
+        { label: 'Publication Charges', route: 'fees', tag: '₹599' },
+        { label: 'DOI Information', route: 'doi', tag: '' },
+        { label: 'Fast Publication', route: 'fast', tag: '' },
+        { label: 'My Papers & Dashboard', route: 'mine', tag: '' },
+        { label: 'Saved Papers', route: 'saved', tag: savedCount > 0 ? String(savedCount) : '' },
+        { label: 'Messages', route: 'messages', tag: msgCount > 0 ? String(msgCount) : '' },
+        { label: 'Certificates', route: 'certs', tag: 'PDF' }
+      ]
+    },
+    {
+      heading: 'EDITORIAL & GOVERNANCE',
+      links: [
+        { label: 'About NIJMR', route: 'about', tag: '' },
+        { label: 'Editorial Board', route: 'board', tag: '' },
+        { label: 'Reviewer Roles', route: 'roles', tag: '' },
+        { label: 'Join as Reviewer', route: 'join', tag: '' },
+        { label: 'Journal Policies', route: 'policies', tag: '' },
+        { label: 'Editorial Blogs', route: 'blogs', tag: '' },
+        { label: 'Contact & Help', route: 'contact', tag: '' }
+      ]
+    }
+  ];
+
   return `
-    <div class="container page-section" style="max-width:600px;">
-      <div class="card-surface">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
-          <strong style="font-family:var(--font-serif);font-size:22px;">Author navigation</strong>
-          <a href="#home" class="ag-pill-btn">Close ✕</a>
+    <div class="container mobile-menu-shell">
+      <div class="mobile-menu-panel stagger-item" style="--i:0;">
+        <div class="mm-head">
+          <div class="mm-brand">
+            <div class="brand-crest" style="width:36px;height:36px;">${ICONS.crest}</div>
+            <div>
+              <div class="mm-brand-title">NIJMR</div>
+              <div class="mm-brand-sub">ISSN: 2583-3480 &bull; Open Access</div>
+            </div>
+          </div>
+          <a href="#home" class="mm-close" aria-label="Close navigation menu">✕</a>
         </div>
-        ${[
-          ['Home','home'],['Explore Papers','explore'],['Current Issue','current'],['Journals','journals'],
-          ['Submit Manuscript','submit'],['Author Portal','mine'],['Track Submission','lookup'],
-          ['Saved Papers','saved'],['Certificates','certs'],['Editorial Board','board'],['RMS Login','rms'],['Editorial Admin','admin']
-        ].map(([l, r]) => `<a class="dropdown-link" href="#${r}" style="padding:10px 12px;border-bottom:1px solid var(--border-warm);">${l}</a>`).join('')}
+
+        <button type="button" class="mm-search-bar" onclick="openSearchModal()">
+          ${ICONS.search}
+          <span>Search papers, authors, DOIs…</span>
+        </button>
+
+        <div class="mm-primary-actions">
+          <a href="#submit" class="btn-primary-burgundy mm-cta">Submit Manuscript ↗</a>
+          <a href="#lookup" class="btn-secondary-ivory mm-cta">Track Submission</a>
+        </div>
+
+        <div class="mm-sections">
+          ${sections.map((sec) => `
+            <div class="mm-group">
+              <div class="mm-group-title">${esc(sec.heading)}</div>
+              <div class="mm-link-grid">
+                ${sec.links.map((item) => `
+                  <a href="#${item.route}" class="mm-link-card">
+                    <span class="mm-link-label">${esc(item.label)}</span>
+                    <span class="mm-link-right">
+                      ${item.tag ? `<span class="mm-badge ${item.hot ? 'hot' : ''}">${esc(item.tag)}</span>` : ''}
+                      <span class="mm-chevron">›</span>
+                    </span>
+                  </a>
+                `).join('')}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+
+        <div class="mm-portals">
+          <div class="mm-group-title" style="color:#E8C77B;margin-bottom:8px;">STAFF &amp; REFEREE PORTALS</div>
+          <div class="mm-portal-grid">
+            <a href="#rms" class="mm-portal-btn">
+              <strong>RMS Login</strong>
+              <span>Reviewer workspace</span>
+            </a>
+            <a href="#admin" class="mm-portal-btn">
+              <strong>Editorial Admin</strong>
+              <span>Decisions &amp; publishing</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="mm-foot">
+          <span>✦ Peer-Reviewed</span>
+          <span>&bull;</span>
+          <span>CC BY 4.0</span>
+          <span>&bull;</span>
+          <span>Monthly</span>
+        </div>
       </div>
     </div>
   `;

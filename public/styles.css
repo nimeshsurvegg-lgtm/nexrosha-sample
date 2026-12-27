@@ -645,18 +645,48 @@ button, input, select, textarea { font-family: inherit; }
 
 .btn-header-ghost:hover { background: rgba(255, 255, 255, 0.16); }
 
+.mobile-header-actions {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(201, 162, 84, 0.38);
+  color: #F6E6C2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.mobile-icon-btn:active,
+.mobile-menu-btn:active {
+  transform: scale(0.95);
+}
+
 .mobile-menu-btn {
   display: none;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   padding: 7px 14px;
   border-radius: var(--radius-pill);
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(201, 162, 84, 0.42);
   color: #FFFFFF;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.mobile-menu-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
 }
 
 /* ---------- Hero Section (Exact Match to Reference Image) ---------- */
@@ -1210,6 +1240,7 @@ button, input, select, textarea { font-family: inherit; }
 }
 @media (max-width: 1180px) {
   .nav-pill-track, .header-ctas { display: none; }
+  .mobile-header-actions { display: inline-flex; }
   .mobile-menu-btn { display: inline-flex; }
 }
 @media (max-width: 1360px) and (min-width: 981px) {
@@ -3524,5 +3555,255 @@ textarea:focus-visible {
   .card-surface {
     box-shadow: none !important;
     border-color: #CCCCCC !important;
+  }
+}
+
+/* ==========================================================================
+   EXECUTIVE BURGUNDY & GOLD MOBILE MENU (#menu)
+   ========================================================================== */
+.mobile-menu-shell {
+  max-width: 560px;
+  padding: 16px 14px 36px;
+}
+
+.mobile-menu-panel {
+  background: #FFFFFF;
+  border: 1px solid #E5DED4;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(32, 16, 18, 0.14);
+}
+
+.mm-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px;
+  background: linear-gradient(135deg, #4A151B 0%, #2C090D 100%);
+  border-bottom: 1.5px solid #B68D40;
+  color: #FFFFFF;
+}
+
+.mm-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mm-brand-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  color: #FFFFFF;
+}
+
+.mm-brand-sub {
+  font-size: 10.5px;
+  color: #E8C77B;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-top: 2px;
+}
+
+.mm-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(232, 199, 123, 0.45);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.mm-close:hover {
+  background: rgba(255, 255, 255, 0.24);
+  transform: scale(1.06);
+}
+
+.mm-search-bar {
+  width: calc(100% - 32px);
+  margin: 16px 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: #FAF8F5;
+  border: 1px solid #DFD5C7;
+  color: #6B5E59;
+  font-size: 13.5px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.mm-search-bar:hover {
+  border-color: #B68D40;
+  background: #FFFFFF;
+}
+
+.mm-primary-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 12px 16px 16px;
+  border-bottom: 1px solid #EDE5D8;
+}
+
+.mm-cta {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  padding: 11px 10px !important;
+  font-size: 12.5px !important;
+  white-space: nowrap;
+}
+
+.mm-sections {
+  padding: 14px 16px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.mm-group-title {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #9A742C;
+  margin-bottom: 8px;
+}
+
+.mm-link-grid {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #EBE3D7;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #FAF8F5;
+}
+
+.mm-link-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-bottom: 1px solid #ECE4D8;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #241618;
+  transition: background 0.18s ease, color 0.18s ease, padding-left 0.18s ease;
+}
+
+.mm-link-card:last-child {
+  border-bottom: none;
+}
+
+.mm-link-card:hover,
+.mm-link-card:active {
+  background: #FFFFFF;
+  color: #4A151B;
+  padding-left: 18px;
+}
+
+.mm-link-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.mm-badge {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #EFE7D9;
+  color: #4A151B;
+  font-size: 10px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.mm-badge.hot {
+  background: #1D3C2B;
+  color: #F4E8CC;
+}
+
+.mm-chevron {
+  font-size: 17px;
+  line-height: 1;
+  color: #B68D40;
+  font-weight: 600;
+}
+
+.mm-portals {
+  margin: 14px 16px 16px;
+  padding: 14px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #3A0D12 0%, #24070B 100%);
+  border: 1px solid rgba(201, 162, 84, 0.45);
+}
+
+.mm-portal-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.mm-portal-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(232, 199, 123, 0.28);
+  color: #FFFFFF;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.mm-portal-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: #E8C77B;
+}
+
+.mm-portal-btn strong {
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.mm-portal-btn span {
+  font-size: 10.5px;
+  color: #E3D3BF;
+}
+
+.mm-foot {
+  padding: 12px 16px;
+  border-top: 1px solid #EDE5D8;
+  background: #FAF8F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #7A6B65;
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 390px) {
+  .mm-primary-actions,
+  .mm-portal-grid {
+    grid-template-columns: 1fr;
   }
 }
