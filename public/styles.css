@@ -2962,7 +2962,36 @@ body.is-preloading .cascade-card {
 
 @media (max-width: 640px) {
   .footer-grid { grid-template-columns: 1fr; padding: 34px 0 26px; gap: 24px; }
-  .indexing-inner { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .indexing-band { padding: 14px 0; }
+  .indexing-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .indexing-label {
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    color: #8A7A72;
+  }
+  .indexing-badges {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    width: 100%;
+  }
+  .indexing-badge {
+    justify-content: flex-start;
+    padding: 7px 9px;
+    border-radius: 9px;
+    font-size: 10.5px;
+    gap: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .discovery-strip { padding: 14px 0; }
+  .discovery-inner { padding-left: 16px; padding-right: 16px; gap: 10px; }
+  .discovery-inner a { font-size: 13px !important; }
 }
 
 /* ==========================================================================
